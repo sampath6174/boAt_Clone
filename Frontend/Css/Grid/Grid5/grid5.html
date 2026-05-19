@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid5</title>
+    <style>
+        body{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #box5{
+            height: 200px;
+            width: 330px;
+            background-color: rgb(4, 4, 44);
+        }
+        #box1-5{
+            margin: 5px;
+            margin-top: 10px;
+            height: 13px;
+            display: flex;
+            justify-content: space-between;
+
+        }
+        #dot1-5, #dot2-5, #dot3-5{
+            height: 10px;
+            width: 10px;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+        #dot1-5{
+            background-color: blueviolet;
+
+        } 
+        #dot2-5{
+            background-color: aqua;
+        } 
+        #dot3-5{
+            background-color: orangered;
+        }
+        #dots-5{
+            display: flex;
+            margin-left:5px;
+            align-items: center;
+            
+        }
+        #input-5{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        input{
+            height:9px;
+            width: 250px;
+            margin-right: 2.5px;
+        }
+        #box2-5{
+            display: grid;
+            grid-template-columns: 46px 46px 46px 46px 46px 46px ;
+            grid-template-rows: 47px 47px 47px ;
+            grid-gap: 8px;
+            padding: 5px;
+            margin-left: 2px;
+        }
+        #box2-item1-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+        #box2-item2-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+        #box2-item3-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+        #box2-item4-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 4;
+            grid-column-end: 5;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+        #box2-item5-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 5;
+            grid-column-end: 6;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+        #box2-item6-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 6;
+            grid-column-end: 7;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+        #box2-item7-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 2;
+            grid-row-end:3;
+            
+        }
+        #box2-item8-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 2;
+            grid-row-end:3;
+        }
+        #box2-item9-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 2;
+            grid-row-end:3;
+        }
+        #box2-item10-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 4;
+            grid-column-end: 5;
+            grid-row-start: 2;
+            grid-row-end:3;
+        }
+        #box2-item11-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start:5;
+            grid-column-end: 6;
+            grid-row-start: 2;
+            grid-row-end:3;
+        }
+        #box2-item12-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 6;
+            grid-column-end: 7;
+            grid-row-start: 2;
+            grid-row-end:3;
+        }
+        #box2-item13-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 3;
+            grid-row-end:4;
+        }
+        #box2-item14-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 3;
+            grid-row-end:4;
+        }
+        #box2-item15-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 3;
+            grid-row-end:4;
+        }
+        #box2-item16-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 4;
+            grid-column-end: 5;
+            grid-row-start: 3;
+            grid-row-end:4;
+        }
+        #box2-item17-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 5;
+            grid-column-end: 6;
+            grid-row-start: 3;
+            grid-row-end:4;
+        }
+        #box2-item18-5{
+            background-color: rgb(216, 11, 144);
+            grid-column-start: 6;
+            grid-column-end: 7;
+            grid-row-start: 3;
+            grid-row-end:4;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div id="box5">
+        <div id="box1-5">
+            <div id="dots-5">
+                <div id="dot1-5"></div>
+                <div id="dot2-5"></div>
+                <div id="dot3-5"></div>
+            </div>
+            <div id="input-5">
+                <input type="text">
+            </div>
+        </div>
+        <div id="box2-5">
+            <div id="box2-item1-5"></div>
+            <div id="box2-item2-5"></div>
+            <div id="box2-item3-5"></div>
+            <div id="box2-item4-5"></div>
+            <div id="box2-item5-5"></div>
+            <div id="box2-item6-5"></div>
+            <div id="box2-item7-5"></div>
+            <div id="box2-item8-5"></div>
+            <div id="box2-item9-5"></div>
+            <div id="box2-item10-5"></div>
+            <div id="box2-item11-5"></div>
+            <div id="box2-item12-5"></div>
+            <div id="box2-item13-5"></div>
+            <div id="box2-item14-5"></div>
+            <div id="box2-item15-5"></div>
+            <div id="box2-item16-5"></div>
+            <div id="box2-item17-5"></div>
+            <div id="box2-item18-5"></div>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid6</title>
+    <style>
+        body{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #box6{
+            height: 200px;
+            width: 330px;
+            background-color: rgb(7, 7, 44);
+
+
+        }
+        #box1-6{
+            margin: 5px;
+            margin-top: 7px;
+            height: 12px;
+            display: flex;
+            justify-content: space-between;
+        }
+        #dots-6{
+            display: flex;
+            align-items: center;
+            margin-left: 5px;
+        }
+        #dot1-6, #dot2-6, #dot3-6{
+            height: 10px;
+            width: 10px;
+            border-radius: 50%;
+            margin-right: 5px;
+        }
+        #dot1-6{
+            background-color: blueviolet;
+
+        } 
+        #dot2-6{
+            background-color: aqua;
+        } 
+        #dot3-6{
+            background-color: orangered;
+        }
+        #input-6{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            
+
+        }
+        input{
+            height:9px;
+            width: 260px;
+            margin-right: 0px;
+        }
+
+        #box2-6{
+            padding: 2px 5px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 29px 29px 29px 29px 29px;
+            grid-gap:6px;
+        }
+        #box2-item1-6{
+            background-color: orangered;
+            grid-column-start: 1;
+            grid-column-end: 3;
+            grid-row-start: 1;
+            grid-row-end: 2;
+
+        }
+        #box2-item2-6{
+            background-color: orangered;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 1;
+            grid-row-end: 2;
+            
+        }
+        #box2-item3-6{
+            background-color: orangered;
+            grid-column-start: 4;
+            grid-column-end: 5;
+            grid-row-start: 1;
+            grid-row-end: 2;
+            
+        }
+        #box2-item4-6{
+            background-color: orangered;
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 2;
+            grid-row-end: 3;
+            
+        }
+        #box2-item5-6{
+            background-color: orangered;
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 2;
+            grid-row-end: 3;
+            
+        }
+        #box2-item6-6{
+            background-color: orangered;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 2;
+            grid-row-end: 3;
+            
+        }
+        #box2-item7-6{
+            background-color: orangered;
+            grid-column-start: 1;
+            grid-column-end: 3;
+            grid-row-start: 3;
+            grid-row-end: 5;
+            
+        }
+        #box2-item8-6{
+            background-color: orangered;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 3;
+            grid-row-end: 4;
+            
+        }
+        #box2-item9-6{
+            background-color: orangered;
+            grid-column-start: 4;
+            grid-column-end: 5;
+            grid-row-start: 3;
+            grid-row-end: 4;
+            
+        }
+        #box2-item10-6{
+            background-color: orangered;
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 4;
+            grid-row-end: 5;
+            
+        }
+        #box2-item11-6{
+            background-color: orangered;
+            grid-column-start: 1;
+            grid-column-end: 4;
+            grid-row-start: 5;
+            grid-row-end: 6;
+            
+        }
+        #box2-item12-6{
+            background-color: orangered;
+            grid-column-start: 4;
+            grid-column-end: 5;
+            grid-row-start: 5;
+            grid-row-end: 6;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <div id="box6">
+        <div id="box1-6">
+            <div id="dots-6">
+                <div id="dot1-6"></div>
+                <div id="dot2-6"></div>
+                <div id="dot3-6"></div>
+            </div>
+            <div id="input-6">
+                <input type="text">
+            </div>
+        </div>
+        <div id="box2-6">
+            <div id="box2-item1-6"></div>
+            <div id="box2-item2-6"></div>
+            <div id="box2-item3-6"></div>
+            <div id="box2-item4-6"></div>
+            <div id="box2-item5-6"></div>
+            <div id="box2-item6-6"></div>
+            <div id="box2-item7-6"></div>
+            <div id="box2-item8-6"></div>
+            <div id="box2-item9-6"></div>
+            <div id="box2-item10-6"></div>
+            <div id="box2-item11-6"></div>
+            <div id="box2-item12-6"></div>
+        </div>
+    </div>
+    
+</body>
+</html>

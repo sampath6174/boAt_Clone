@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+    <!-- <style>
+        fieldset{
+            background: linear-gradient(45deg, orange, aqua, rgb(223, 16, 50)) ;
+            width: 200px;
+            border-radius: 0px 50px 50px 50px ;
+            
+        }
+    
+    </style> -->
+
+    <!-- <style>
+        table{
+            border: 1px solid black;
+            border-collapse: collapse;
+            background:linear-gradient(45deg, orange, green, aqua) ;
+        }
+        th, td{
+            border: 1px solid black;
+            padding: 5px;
+            
+        }
+        input{
+            background-color:rgb(236, 227, 227);
+            border: 1px solid black;
+        }
+    </style>
+
+    <style>
+        table{
+            border: 1px solid black;
+            border-collapse: collapse;
+            
+        }
+        td, th{
+            border: 1px solid black;
+            padding: 10px;
+        }
+    </style> -->
+</head>
+<body>
+
+    <form>
+       <fieldset>
+        <legend style="text-align: center; border:1px solid black; border-radius:5px; background-color:black; color:white;">Application Form</legend>
+
+        
+         Username: <input type="text" placeholder="Enter your Username">
+        <br><br>
+        Email: <input type="Email"  placeholder="Enter your Email">
+        <br><br>
+        Password: <input type="password" placeholder="Enter your password">
+        <br><br>
+        Contact: <input type="tel" placeholder="mobile" inputmode="numeric" maxlength="10" pattern="[6-9][0-9]{9}">
+        <br><br>
+        Gender: <input type="radio">Male <input type="radio">Male
+        <br><br>
+        Skills: <input type="checkbox">Html
+        <input type="checkbox">Css
+        <input type="checkbox">Javascript
+        <input type="checkbox">React
+        <input type="checkbox">Backend
+        <br><br>
+        <input type="file">
+        <br><br>
+        Country: 
+        <select name="country">
+            <option >India</option>
+            <option >Usa</option>
+            <option >Japan</option>
+        </select>
+        <br><br>
+        <input type="textarea" placeholder="Enter your feedback">
+        <br><br>
+        <input style="border-radius: 15px; border:none;" type="submit">
+        <br>
+       </fieldset>
+
+    </form>
+    <br><br>
+    <br><br>
+    <button><a href="../Projects/Portfolio.html">Go to Portfolio</a></button>
+
+    
+</body>
+</html>

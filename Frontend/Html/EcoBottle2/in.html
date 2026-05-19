@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,tr,td,th{
+            border: 1px solid black;
+        }
+        .cdiv{
+            border: 2px solid ;
+            border-image: linear-gradient(to right, orange, blue, green) 1;
+            position: relative;
+            top: 10px;
+            margin-left: 10px;
+            margin-top: 30px;
+            margin-right: 10px; 
+        }
+        .mdiv
+        {
+            position:relative;
+        }
+        .video{
+            position: absolute;
+            top: 0;
+            left: 0;
+            right:0;
+            width: 100%;
+            height: 100%;
+            object-fit: fill;
+            z-index: -1;
+        }
+        
+        .one{
+            border: none;
+        }
+        .two{
+            padding-left: 5%;
+            margin-top: 2%;
+            margin-bottom: 2%;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <div class="mdiv">
+    <video autoplay muted loop class="video">
+         <source src="https://cdn.pixabay.com/video/2024/02/06/199596-910653729_large.mp4">
+    </video>
+    <div class="cdiv">
+    <nav id="nav" style="padding-left: 10px; margin-top: 10px;">
+        <a href="#abt">About</a>|
+        <a href="#fea">Features</a>|
+        <a href="#spe">Specifications</a>|
+        <a href="#gal">Gallery</a>|
+        <a href="#rev">Reviews</a>|
+        <a href="#faq">FAQ</a>|
+        <a href="#con">Contact</a>|
+    </nav>
+    <section>
+    <h1 style="color: white; padding-left: 10px; margin-top: 20px;" >EcoBottle</h1>
+    <h2 style="color: white; padding-left: 10px; margin-top: 20px;">Stay Hydrated, Save the Plant</h2>
+    <!--<a href="">Order Now</a>-->
+    <marquee behavior="" direction="" style="color: white; margin-top: 15px;">🎉Big Summer Sale! EcoBottle Now Just For $ 15 -  Limted Time Offer!🎉</marquee>
+    </section>
+    <!--Gallery-->
+    <section >
+    <h2 id="gal" style="color: white; padding-left:10px; margin-top: 20px;" >Gallery</h2>
+    <img src="https://hips.hearstapps.com/hmg-prod/images/701/indestructable-hydro-flask-water-bottles-black-friday-1511616967.jpg?crop=1xw:0.786xh;center,top&resize=1200:*" alt="" width="150px" height="157px" style="margin-left: 2%; margin-bottom: 2%;">
+    <img class="two" src="https://pinaywise.com/wp-content/uploads/2024/02/Hydro-Flask-Wide-Mouth-with-Straw-2048x2048.jpg" alt="" width="13%">
+    <img class="two" src="https://i.pinimg.com/736x/d9/8b/ea/d98beaeeb12e2a789dd80e0aaec4d5aa.jpg" alt="" width="13%">
+    <img class="two" src="https://content.backcountry.com/images/items/large/HYF/HYFZ01H/GOJ_D1.jpg" alt="" width="13%">
+    <img class="two" src="https://www.brainiacsbest.com/content/images/size/w600/2023/07/Hydro-Flask-Wide-Mouth-Straw-Lid-32-oz.--2-.jpg" alt="" width="13%">
+
+    </section>
+    </div>
+
+    <!--Reviews-->
+    <section >
+    <h2 id="rev" style="color: yellow; margin-top: 20px; padding-left: 20px;">Customer Reviews</h2>
+    <p style="padding-left: 50px; color: yellow; margin-top: 10px;">"Best water bottle i've ever owned"</p>
+    <p style="color: yellow; margin-top: 10px; padding-left: 300px;">-Sarah</p>
+    <p style="padding-left: 50px; color: yellow; margin-top: 10px;">"Keeps my drinks cold for hours"</p>
+    <p style="color: yellow; padding-left: 300px; padding-bottom: 20px;">-James</p>
+    </section>
+    </div>
+
+
+    <div class="one">
+    <!--About-->
+    <section>
+    <h2 id="abt">About EcoBottle</h2>
+    <p>The EcoBottle is a reusable water bottle designed to reduce plastic waste while keeping your drinks fresh all day. Perfect forr travel, work, and fitness.</p>
+    </section>
+    <!-- Features-->
+     <section >
+     <h2 id="fea">Key Features</h2>
+    <ul>
+        <li>BPA-free stainless steel</li>
+        <li>Leak-proof design</li>
+        <li>750ml capacity</li>
+        <li>Available in multiple colors</li>
+    </ul>
+    </section>
+    <!--Specifications-->
+    <section>
+    <h2 id="spe">Specifications</h2>
+    <table>
+        <tr>
+            <th>Price</th>
+            <td>$15</td>
+        </tr>
+        <tr>
+            <th>Material</th>
+            <td>Stainless Steel</td>
+        </tr>
+        <tr>
+            <th>Size</th>
+            <td>750ml</td>
+        </tr>
+        <tr>
+            <th>Warranty</th>
+            <td>1 Year</td>
+        </tr>
+    </table>
+    </section>
+    <section>
+        <h2>Watch our Product in axtion</h2>
+    <p>Discover how EcoBottle keeps your drinks fresh and helps save the Plant!</p>
+    <p><b>Tagline:</b>"EcoBottle-Hydration Meets Sustainability"</p>
+    </section>
+    <!--FAQ-->
+    <section >
+    <h2 id="faq">Frequently Asked Questions</h2>
+    <ol>
+        <li>Is the EcoBottle dishwasher safe?</li>
+        <li>Does it keep drinks hot?</li>
+    </ol>
+    </section>
+    <!--Contact Us-->
+    <section >
+    <h2 id="con">Contact Us</h2>
+    <label>Name:</label><br>
+    <input type="text" placeholder=""><br><br><br>
+    <label>E.Mail</label><br>
+    <input type="text" placeholder=""><br><br><br>
+    <label>Message</label><br>
+    <input type="text" placeholder=""><br><br><br>
+    <button>Submit</button>
+    <p>Contact:support@ecobottle.com</p>
+    <p>&copy; 2026 EcoBottle inc.|All Rights Reserved</p>
+    </section>
+    </div>
+    
+</body>
+</html>

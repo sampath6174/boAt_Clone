@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grid4</title>
+    <style>
+        body{
+            width: 100%;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        #box4{
+            height: 200px;
+            width: 330px;
+            background-color: rgb(4, 4, 44);
+        }
+        #box1-4{
+            margin: 5px;
+            margin-top: 6px;
+            height: 15px;
+            display: flex;
+            justify-content: space-between;
+
+        }
+        #dots-4{
+            display: flex;
+            margin-left:2px;
+            align-items: center;
+            
+        }
+        #input-4{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        input{
+        
+            height:9px;
+            width: 260px;
+            margin-right: 0px;
+            margin-left: 3px;
+        }
+        #dot1-4, #dot2-4, #dot3-4{
+            height: 10px;
+            width: 10px;
+            border-radius: 50%;
+            margin-right: 3px;
+        }
+        #dot1-4{
+            background-color: blueviolet;
+
+        } 
+        #dot2-4{
+            background-color: aqua;
+        } 
+        #dot3-4{
+            background-color: orangered;
+        }
+        #box2-4{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+            grid-template-rows: 23px 23px 23px 23px 23px 23px  ;
+            gap: 5px;
+            
+        }
+        #box2-4{
+            padding: 5px;
+            
+        }
+        #box2-item1-4{
+            background-color: rgb(57, 10, 185);
+            grid-column-start: 1;
+            grid-column-end: 4;
+            grid-row-start: 1;
+            grid-row-end: 3;
+        }
+        #box2-item2-4{
+            background-color: rgb(57, 10, 185);
+            grid-column-start: 4;
+            grid-column-end: 7;
+            grid-row-start: 1;
+            grid-row-end: 3;
+        }
+        #box2-item3-4{
+            background-color: rgb(57, 10, 185);
+            grid-column-start: 1;
+            grid-column-end: 3;
+            grid-row-start: 3;
+            grid-row-end: 6;
+        }
+        #box2-item4-4{
+            background-color: rgb(57, 10, 185);
+            grid-column-start: 3;
+            grid-column-end: 7;
+            grid-row-start: 3;
+            grid-row-end: 6;
+        }
+        #box2-item5-4{
+            background-color: rgb(57, 10, 185);
+            grid-column-start: 1;
+            grid-column-end: 7;
+            grid-row-start: 6;
+            grid-row-end: 7;
+        }
+    </style>
+</head>
+<body>
+    <div id="box4">
+        <div id="box1-4">
+            <div id="dots-4">
+                <div id="dot1-4"></div>
+                <div id="dot2-4"></div>
+                <div id="dot3-4"></div>
+            </div>
+            <div id="input-4">
+                <input type="text">
+            </div>
+        </div>
+        <div id="box2-4">
+            <div id="box2-item1-4"></div>
+            <div id="box2-item2-4"></div>
+            <div id="box2-item3-4"></div>
+            <div id="box2-item4-4"></div>
+            <div id="box2-item5-4"></div>
+        </div>
+    </div>
+    
+</body>
+</html>
